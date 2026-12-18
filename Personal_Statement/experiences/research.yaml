@@ -1,0 +1,95 @@
+# Machine learning & robotics research projects. Same entry format as work.yaml.
+
+research:
+  - id: lvp
+    title: Continual Learning on Foundation Models
+    dates: 2025-Present
+    tags: [ml, continual-learning, foundation-model, vlm, vit, retrieval]
+    bullets:
+      - id: lvp
+        tags: [retrieval, memory]
+        text: Developed **Label Vector Pool (LVP)** for efficient foundation model knowledge storage and retrieval.
+      - id: clip
+        tags: [vlm, clip, long-tail]
+        text: >-
+          Leveraged the **LVP** within **VLM(CLIP)** to outperform state-of-the-art baselines by
+          **40.7%** in long-tail continual learning, research was accepted for an
+          **oral presentation** at the CVPR 2025 Workshop.
+      - id: vit
+        tags: [vit, clustering, ood]
+        text: >-
+          Enhanced **Vision Transformer (ViT)** representations by integrating novel clustering
+          algorithms into the **LVP**. Achieved **SOTA** performance across out-of-distribution
+          (OOD) and large-scale benchmarks. Paper was accepted at ACML 2026.
+      - id: toyota
+        tags: [time-series, industry]
+        text: >-
+          **Transferred LVP to time-series anomaly prediction during a 2026 internship at Toyota
+          InfoTech Labs**, demonstrating the method generalizes beyond vision encoders.
+      - id: generative-replay
+        tags: [generative, efficiency]
+        text: >-
+          Extended the LVP with **generative replay**, improving accuracy by **2.5 points** over
+          our previous state-of-the-art across four benchmarks while **reducing inference cost by 10×**.
+
+  - id: prompt-dil
+    title: Prompt-based Domain Incremental Learning
+    dates: "2024"
+    tags: [ml, continual-learning, prompt, transformer]
+    bullets:
+      - id: prompt-pool
+        text: Developed a **domain prompt pool** to preserve domain-specific knowledge across tasks.
+      - id: classifier-pool
+        text: >-
+          Implemented a **dynamic classifier pool** featuring independently trained heads for each
+          domain, enabling **scalable multi-domain adaptation**.
+      - id: summary
+        text: >-
+          Our approach integrates the strengths of both prompt-based and architecture-based
+          methods, while significantly reducing memory usage and computational overhead.
+          The paper is published at ECAI 2024.
+
+  - id: semantic-slam
+    title: Semantic SLAM
+    dates: 2022 - 2023
+    tags: [robotics, slam, ros, computer-vision, yolo, simulation]
+    bullets:
+      - id: yolo
+        tags: [computer-vision, yolo]
+        text: Constructed an RGB-D dataset of objects and trained a YOLO model from scratch, achieving over **97%** accuracy.
+      - id: sim
+        tags: [simulation]
+        text: >-
+          Built an office simulation environment to evaluate a ground robot's SLAM performance
+          and image-processing capabilities.
+      - id: ros-nav
+        tags: [ros, navigation]
+        text: >-
+          Leveraged **ROS** to architect an autonomous navigation system that streamlined
+          **simultaneous execution and data collection**.
+      - id: semantic
+        tags: [slam]
+        text: >-
+          Integrated **projected semantic features** to bolster robustness in **localization and
+          mapping** tasks and support **semantic map construction**. Published in SSCI 2023.
+
+  - id: turtlebot-dqn
+    title: Turtlebot3 Autonomous Driving in Racetrack
+    dates: "2020"
+    tags: [robotics, reinforcement-learning]
+    bullets:
+      - id: dqn
+        text: >-
+          Engineered a **Deep Q-Network (DQN)** for autonomous navigation, utilizing
+          **Reinforcement Learning** to map depth-image observations to discrete control actions
+          while employing **experience replay** to ensure training convergence.
+
+  - id: math-manipulator
+    title: Intelligent Math Question Solving Manipulator
+    dates: "2019"
+    tags: [robotics, manipulator]
+    bullets:
+      - id: adaptive
+        text: Designed an adaptive method to write numbers in various angles and scales by the manipulator.
+      - id: solve
+        text: The system can solve simple math equations and write down the answer automatically.

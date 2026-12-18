@@ -1,0 +1,35 @@
+# Hardware acceleration & embedded systems projects. Same entry format as work.yaml.
+
+hardware:
+  - id: fpga-dnn
+    title: DNN Inference Accelerator on FPGA
+    dates: 2024 - Present
+    tags: [fpga, hls, hardware, accelerator, embedded]
+    bullets:
+      - id: hls
+        text: >-
+          Designed a custom **hardware accelerator for DNN inference** on a **Xilinx FPGA**, using
+          **High-Level Synthesis (HLS)** to translate C++ descriptions into optimized RTL.
+      - id: soc
+        text: >-
+          Optimized the **data path for parallelism and data reuse**, and integrated the core into
+          an **FPGA SoC** with **AXI-Lite/AXI-Stream** interfaces to an Arm host delivering higher
+          **inference throughput per watt** than the CPU/GPU baseline.
+
+  - id: security-switch
+    title: Security Switch
+    dates: 2022 - 2024
+    tags: [fpga, hls, hardware, networking, embedded, linux]
+    bullets:
+      - id: ip-core
+        text: >-
+          Architected a high-throughput **packet inspection IP core** in **HLS**, matching payloads
+          against a hardware rule table; implemented on the **Xilinx ZCU102** via **Vivado**.
+      - id: codesign
+        text: >-
+          Validated through hardware/software co-design: **bare-metal C** test applications in
+          **Vitis**, plus a full **embedded Linux** image built with **PetaLinux** and deployed via SD card.
+      - id: docker
+        text: >-
+          Built a **PetaLinux meta-layer** enabling **containerized (Docker) applications** to run
+          directly on the ZCU102.

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ profile.name }} — {{ kind|title }}</title>
+<style>
+{{ css }}
+:root {
+{%- for name, value in style_vars.items() %}
+  {{ name }}: {{ value }};
+{%- endfor %}
+}
+@page { size: {{ page.size }}; margin: {{ page.margin }}; }
+{%- if page.get("first_size") %}
+@page :first { size: {{ page.first_size }}; }
+{%- endif %}
+</style>
+</head>
+<body>
+<header>
+  <h1>{{ profile.name }}</h1>
+  <div class="contact">
+    {%- for c in profile.contact -%}
+      <span>{% if c.url %}<a href="{{ c.url }}">{{ c.text }}</a>{% else %}{{ c.text }}{% endif %}</span>
+    {%- endfor -%}
+  </div>
+</header>
+
+{% for s in sections %}
+<section class="{{ s.type }}">
+  <h2>{{ s.title }}</h2>
+
+  {%- if s.type == "summary" %}
+  <div class="summary"><p>{{ s.text|inline }}</p></div>
+
+  {%- elif s.type == "education" %}
+  <div class="edu">
+    {%- for e in s["items"] %}
+    <div class="entry">
+      <div class="bar"><span>{{ e.degree|inline }} – {{ e.school|inline }}</span><span class="dates">{{ e.dates }}</span></div>
+      {%- if s.get("details") and e.get("details") %}
+      <ul class="bullets">{% for d in e.details %}<li>{{ d|inline }}</li>{% endfor %}</ul>
+      {%- endif %}
+    </div>
+    {%- endfor %}
+  </div>
+
+  {%- elif s.type == "entries" %}
+    {%- for e in s["items"] %}
+    <div class="entry">
+      <div class="bar"><span>{{ e.title|inline }}</span><span class="dates">{{ e.dates }}</span></div>
+      {%- if e.get("bullets") %}
+      <ul class="bullets">
+        {%- for b in e.bullets %}
+        <li>{{ b.text|inline }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+    {%- endfor %}
+
+  {%- elif s.type == "publications" %}
+  <div class="lines pubs">
+    {%- for p in s["items"] %}
+    <p>{{ p|publication }}</p>
+    {%- endfor %}
+  </div>
+
+  {%- elif s.type == "list" %}
+  <div class="lines">
+    {%- for line in s["items"] %}
+    <p>{{ line|inline }}</p>
+    {%- endfor %}
+  </div>
+
+  {%- elif s.type == "skills" %}
+  <div class="lines skills">
+    {%- for g in s["items"] %}
+    <p>{{ g.label }}: <span class="items">{{ g["items"]|join(", ")|inline }}</span></p>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+</section>
+{% endfor %}
+</body>
+</html>

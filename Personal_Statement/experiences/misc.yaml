@@ -1,0 +1,26 @@
+# Short one-line lists (peer review, awards, talks ...) and skills.
+# A target renders any list here with `type: list, source: <key>`.
+
+reviews:
+  - Served as a reviewer for The Association for the Advancement of Artificial Intelligence (**AAAI**).
+  - Served as a reviewer for International Conference on Computer Vision (**ICCV**).
+  - Served as a reviewer for International Conference on Learning Representations(**ICLR**).
+  - Served as a reviewer for **IEEE Transactions on Multimedia**.
+  - Served as a reviewer for **IEEE Transactions on Computers**.
+  - Served as a reviewer for **IEEE Transactions on Neural Networks and Learning Systems**.
+  - Served as a reviewer for **Pattern Recognition**.
+
+# Each group renders as "Label: item, item, ...". `id` lets targets pick or reorder groups.
+skills:
+  - id: programming
+    label: Programming
+    items: [Python(PyTorch), C/C++, Verilog]
+  - id: ml
+    label: Machine Learning
+    items: [LLM, VLM, Deep Learning, Reinforcement Learning, Prompt Engineering, Transformer]
+  - id: robotics
+    label: Robotics
+    items: [ROS/ROS2, Simulation Environments, Embedded Systems, Sensors Fusion]
+  - id: fpga
+    label: FPGA
+    items: [Vivado, HLS, Vitis, ANN Accelerator, AXI-Lite/AXI-Stream]

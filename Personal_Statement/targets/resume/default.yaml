@@ -1,0 +1,45 @@
+# General-purpose resume: the layout of resume.2026.9.12.pdf with the grey header bars
+# of Yue-Ma-Resume.pdf.
+# Copy this file to targets/resume/<job-name>.yaml and edit it to tailor for a job.
+#
+# Section types: summary | education | entries | publications | list | skills
+# `items:` forms (see README.md):
+#   omitted or all                   -> everything from the source, in file order
+#   {tags: [..], exclude: [..]}      -> entries sharing any tag
+#   [id, {id: x, bullets: [...], title: ..., dates: ...}]  -> explicit order / overrides
+#   bullets: [bullet-id | index | {text: "one-off tailored wording"}]
+
+output: Yue-Ma-Resume.pdf
+max_pages: 2
+
+# A4, same geometry as resume.2026.9.12.pdf: text 20pt from the sides
+# (16pt page margin + 4pt bar bleed inside the page).
+page:
+  size: A4
+  margin: 4.4pt 16pt 20pt
+
+sections:
+  - title: Education
+    type: education
+
+  - title: Work Experience
+    source: work
+    items: [toyota, mit-bwsi]
+
+  - title: Machine Learning & Robotics Research Experience
+    source: research
+    items: [lvp, prompt-dil, semantic-slam, turtlebot-dqn, math-manipulator]
+
+  - title: Hardware Acceleration & Embedded Systems
+    source: hardware
+    items: [fpga-dnn, security-switch]
+
+  - title: Publications
+    type: publications
+
+  - title: Peer-Review Experience
+    type: list
+    source: reviews
+
+  - title: Skills
+    type: skills

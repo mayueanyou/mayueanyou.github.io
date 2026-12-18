@@ -1,0 +1,68 @@
+# Example of a job-tailored resume (FPGA / ML-hardware role). Not rendered by a bare
+# `python render.py`; render it explicitly:
+#   python render.py targets/examples/hardware-engineer.yaml
+# Real tailored resumes go in targets/resume/<job-name>.yaml.
+
+kind: resume
+output: Yue-Ma-Resume-example-hardware.pdf
+max_pages: 1
+
+page:                 # standard sheet for this one
+  size: Letter
+  margin: 0.35in 0.4in
+
+style:                # tighter than the default look so it fits one page
+  font_size: 9pt
+  name_size: 24pt
+  section_size: 14pt
+  line_height: 1.28
+  bullet_gap: 2.5pt
+  entry_gap: 7pt
+  section_gap: 6pt
+
+sections:
+  - title: Summary
+    type: summary
+    text: >-
+      Ph.D. candidate in Computer Engineering building **FPGA accelerators for DNN inference**
+      (HLS, Vivado/Vitis, AXI) and efficient **foundation-model** systems for edge deployment.
+
+  - title: Education
+    type: education
+
+  - title: Hardware Acceleration & Embedded Systems     # hardware first for this role
+    source: hardware
+    items:
+      - fpga-dnn
+      - id: security-switch
+        bullets: [ip-core, codesign]
+
+  - title: Work Experience
+    source: work
+    items:
+      - id: toyota
+        bullets:
+          - pipeline
+          - text: >-
+              Compressed the retrieval memory with **k-means to 37% of the storage** at equal
+              accuracy, enabling **retraining-free deployment on fixed edge hardware**.
+
+  - title: Research Experience
+    source: research
+    items:
+      - id: lvp
+        bullets: [clip, generative-replay]
+      - id: semantic-slam
+        bullets: [ros-nav]
+
+  - title: Publications
+    type: publications
+    items: {tags: [first-author]}
+
+  - title: Skills
+    type: skills
+    items:
+      - fpga
+      - programming
+      - id: ml
+        items: [Deep Learning, Transformer, VLM, Model Compression]

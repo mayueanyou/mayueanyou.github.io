@@ -1,0 +1,54 @@
+# Work experience entries.
+#
+# Entry fields:
+#   id      unique key, used by targets to pick the entry
+#   title   header text (left side of the grey bar)
+#   dates   header text (right side of the grey bar)
+#   tags    free-form keywords; targets can select entries by tag
+#   bullets list of {id, text, tags}. Inline markup in text:
+#             **bold**   __underline__   [link text](https://url)
+
+work:
+  - id: toyota
+    title: Research Scientist Intern, Toyota InfoTech Labs(Mountain View, CA)
+    dates: 2026 summer
+    tags: [ml, time-series, foundation-model, continual-learning, industry]
+    bullets:
+      - id: pipeline
+        tags: [time-series, foundation-model]
+        text: >-
+          Built a **proactive anomaly prediction** pipeline that embeds sliding windows of
+          multichannel time-series data with a pretrained **TSFM(Time Series Foundation Model)**
+          to output a fault-probability vector for each future time step in the prediction horizon.
+      - id: lvp-transfer
+        tags: [retrieval, memory, lvp]
+        text: >-
+          **Adapted my published Label Vector Pool (LVP) method from vision to multichannel
+          time-series** as a **non-parametric memory bank**: query embeddings retrieve the
+          **top-k historical patterns**, whose label vectors are fused by **inverse-distance
+          weighting** into a calibrated **fault-probability trajectory** — reasoning over the
+          full training history at inference, with **no learned retrieval weights**.
+      - id: continual
+        tags: [continual-learning, edge, compression]
+        text: >-
+          Improved detection accuracy from **71.6% to 82.3%** in a continual-learning study by
+          streaming new experience into the memory bank, and matched that accuracy with a
+          **k-means-compressed pool using only 37% of the storage** — enabling
+          **retraining-free deployment on fixed edge hardware**.
+
+  - id: mit-bwsi
+    title: Teaching Assistant, Autonomous RACECAR — MIT Beaver Works Summer Institute
+    dates: 2023 summer & 2024 summer
+    tags: [robotics, ros, teaching, leadership, sensor-fusion]
+    bullets:
+      - id: mentoring
+        tags: [ros, sensor-fusion, teaching]
+        text: >-
+          Instructed and mentored a team of high school students in **ROS2**, building an
+          autonomous racing stack that fused **LiDAR and RGB-D** data for wall/line/lane
+          following, cone slalom, and precision parking.
+      - id: results
+        tags: [leadership]
+        text: >-
+          Teams I mentored took **1st place (2023)** and **2nd place (2024)** in the final
+          competition at MIT.

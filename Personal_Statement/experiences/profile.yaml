@@ -1,0 +1,15 @@
+# Personal info shown in the header of every document.
+name: Yue Ma
+
+# Each contact item is plain text, or {text, url} for a link.
+contact:
+  - text: mayueanyou@gmail.com
+    url: mailto:mayueanyou@gmail.com
+  - "3153851800"
+  - text: https://github.com/mayueanyou
+    url: https://github.com/mayueanyou
+
+# Author-name spellings that get bolded in publication lists.
+highlight_author:
+  - "Ma, Yue"
+  - "Yue Ma"

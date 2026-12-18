@@ -1,0 +1,4 @@
+# intermediate files from `render.py --html`
+resume/*.html
+cv/*.html
+__pycache__/

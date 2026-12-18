@@ -1,0 +1,39 @@
+# Publications, newest first. Rendered as:
+#   Authors. "Title." Venue. **Note**.
+# Names listed in profile.yaml -> highlight_author are bolded automatically.
+
+publications:
+  - id: acml2026
+    authors: Ma, Yue, Boyu Wang, Qinru Qiu
+    title: Robust and Efficient Exemplar-Free Class-Incremental Learning via Multi-Vector Class Representations
+    venue: In The 18th Asian Conference on Machine Learning (Conference Track). 2026
+    note: Oral Presentation
+    tags: [ml, continual-learning, first-author]
+
+  - id: cvprw2025
+    authors: Ma, Yue, Huantao Ren, Boyu Wang, Jingang Jin, Senem Velipasalar, and Qinru Qiu
+    title: "LVP-CLIP: Revisiting CLIP for continual learning with label vector pool"
+    venue: In 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), pp. 231-240. IEEE, 2025
+    note: Oral Presentation
+    tags: [ml, continual-learning, vlm, first-author]
+
+  - id: ecai2024
+    authors: Wang, Boyu, Yue Ma, and Qinru Qiu
+    title: Prompt-based domain incremental learning with modular classification layer
+    venue: >-
+      In ECAI 2024: 27th European Conference on Artificial Intelligence, 13th Conference on
+      Prestigious Applications of Intelligent Systems (PAIS 2024), pp. 666-672. 1, EC1Y 1SP:
+      SAGE Publications Pvt. Ltd, 2024
+    tags: [ml, continual-learning, prompt]
+
+  - id: ssci2023
+    authors: Li, Mingyang, Yue Ma, and Qinru Qiu
+    title: "Semanticslam: Learning based semantic map construction and robust camera localization"
+    venue: In 2023 IEEE Symposium Series on Computational Intelligence (SSCI), pp. 312-317. IEEE, 2023
+    tags: [robotics, slam]
+
+  - id: aspdac2022
+    authors: Li, Yilan, Haowen Fang, Mingyang Li, Yue Ma, and Qinru Qiu
+    title: Neural network pruning and fast training for drl-based uav trajectory planning
+    venue: In 2022 27th Asia and South Pacific Design Automation Conference (ASP-DAC), pp. 574-579. IEEE, 2022
+    tags: [robotics, reinforcement-learning, efficiency]

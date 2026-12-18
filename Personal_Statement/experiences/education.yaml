@@ -1,0 +1,20 @@
+education:
+  - id: phd
+    degree: Ph.D. in Electrical and Computer Engineering
+    school: Syracuse University, Syracuse, NY
+    dates: 2021-2027
+    # Optional extra lines (advisor, thesis, GPA ...). Shown only when a target
+    # sets `details: true` on the education section (the CV does).
+    details: []
+
+  - id: ms
+    degree: M.S. in Computer Engineering
+    school: Syracuse University, Syracuse, NY
+    dates: 2019-2021
+    details: []
+
+  - id: bs
+    degree: B.S. in Automation Engineering
+    school: Beijing University of Chemical Technology, Beijing, China
+    dates: 2015-2019
+    details: []
