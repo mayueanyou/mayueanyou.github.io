@@ -24,3 +24,10 @@ skills:
   - id: fpga
     label: FPGA
     items: [Vivado, HLS, Vitis, ANN Accelerator, AXI-Lite/AXI-Stream]
+
+# Videos not yet tied to a specific project (YouTube, uploaded by Yue Ma).
+# Move a video into its project's `videos:` list once known.
+videos:
+  - title: Gazebo Maze
+    url: https://youtu.be/VxoOjULe-Us
+    date: 2023-10-16

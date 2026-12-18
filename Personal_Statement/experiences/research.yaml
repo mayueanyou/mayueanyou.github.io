@@ -53,6 +53,15 @@ research:
     title: Semantic SLAM
     dates: 2022 - 2023
     tags: [robotics, slam, ros, computer-vision, yolo, simulation]
+    # Demo videos for the SemanticSLAM paper (YouTube, uploaded by Yue Ma).
+    # Not shown on the resume; used by the website.
+    videos:
+      - title: Gazebo SLAM Demo
+        url: https://youtu.be/PwJyZiqeDXI
+        date: 2024-10-14
+      - title: Gazebo SLAM data collection
+        url: https://youtu.be/Z1JcQ1mO-Qo
+        date: 2023-10-16
     bullets:
       - id: yolo
         tags: [computer-vision, yolo]
